@@ -6,7 +6,7 @@ A developer's product can receive the same invitation, integration and billing q
 
 AgentProof connects those steps: versioned knowledge → durable ticket processing → structured, cited drafts → explicit review → a portable handoff. Its reusable answer engine retrieves evidence, validates output, supplies targeted correction feedback and records the cost of each attempt.
 
-[Recorded product demo](https://hxrikumar.github.io/AgentProof/) · [Get started](docs/SUPPORTDESK_GUIDE.md) · [Python integration](docs/SUPPORT_INTEGRATION.md) · [Why this project / interview guide](docs/PROJECT_STORY.md) · [Measured engine results](reports/ANSWER_FINDINGS.md)
+[Recorded product demo](https://hxrikumar.github.io/AgentProof/) · [Get started](docs/SUPPORTDESK_GUIDE.md) · [Python integration](docs/SUPPORT_INTEGRATION.md) · [Why this project / interview guide](docs/PROJECT_STORY.md) · [Measured engine results](reports/ANSWER_FINDINGS.md) · [Portfolio case study](https://hxri.dev/work/agentproof)
 
 ![Actual local-model ticket, edited and approved during a recorded demonstration](docs/screenshots/support-draft-desktop.png)
 
