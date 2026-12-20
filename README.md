@@ -101,4 +101,4 @@ This is a working **single-user local application and integration SDK**, not a d
 
 The engineering contribution is the connected workflow and its failure semantics: knowledge snapshots, durable jobs, idempotency, measured correction, inspectable evidence and review-aware exports. Existing support products solve related problems; this project does not claim to invent the category or to have real customer adoption.
 
-Developer checks: `uv run pytest -q`, `uv run ruff check src tests scripts`, `npm --prefix web test`, `npm --prefix web run build`. The [earlier answer-runtime overview](README.answer-lab.md) and [v0.4 tool-action overview](README.v0.4.md) preserve prior work and reproducibility details.
+Developer checks: `uv run pytest -q`, `uv run ruff check src tests scripts`, `npm --prefix web test`, `npm --prefix web run build`. The [earlier answer-runtime overview](docs/history/answer-lab.md) and [v0.4 tool-action overview](docs/history/v0.4-tool-actions.md) preserve prior work and reproducibility details.
