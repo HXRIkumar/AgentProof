@@ -1,10 +1,12 @@
+> **Earlier version.** This was the project README before AgentProof became SupportDesk. It is kept for its results and reproducibility details. The current overview is the [README](../../README.md).
+
 # AgentProof · Answer Lab
 
 **A self-correcting LLM runtime with reproducible answer-quality, inference-cost and cache measurements.**
 
 Ask questions from documents or extract typed records. Inspect the initial answer, the exact evidence, the critic’s feedback and each revision. Compare the final answer against independent reference labels, then see what the improvement cost.
 
-[Recorded experiment console](https://hxrikumar.github.io/AgentProof/) · [Demo and architecture guide](docs/ANSWER_LAB_GUIDE.md) · [Research](docs/ANSWER_LAB_RESEARCH.md) · [Evaluation protocol](docs/ANSWER_EVALUATION_PLAN.md) · [Frozen evaluation data](examples/answer-suite-v1/README.md) · [Earlier tool-action laboratory](README.v0.4.md)
+[Recorded experiment console](https://hxrikumar.github.io/AgentProof/) · [Demo and architecture guide](../../docs/ANSWER_LAB_GUIDE.md) · [Research](../../docs/ANSWER_LAB_RESEARCH.md) · [Evaluation protocol](../../docs/ANSWER_EVALUATION_PLAN.md) · [Frozen evaluation data](../../examples/answer-suite-v1/README.md) · [Earlier tool-action laboratory](v0.4-tool-actions.md)
 
 ## The workflow
 
@@ -76,11 +78,11 @@ export ANSWER_LAB_MAX_TOKENS=768
 
 Open **http://127.0.0.1:8010**. Model-free recorded experiments are available from the sidebar. The old action workspace is at **/legacy**. SQLite history is local; the service has no tenant authentication and binds to localhost for normal use.
 
-The optional local critic overrides are `ANSWER_LAB_CRITIC_MODEL`, `ANSWER_LAB_CRITIC_MAX_TOKENS` and `ANSWER_LAB_CRITIC_DISABLE_THINKING`. [Hosted inference setup](docs/HOSTED_INFERENCE.md) explains the separate critic endpoint, efficient pinned model and explicit paid opt-in. Keys stay outside the UI and repository; configuring a key alone does not enable paid calls.
+The optional local critic overrides are `ANSWER_LAB_CRITIC_MODEL`, `ANSWER_LAB_CRITIC_MAX_TOKENS` and `ANSWER_LAB_CRITIC_DISABLE_THINKING`. [Hosted inference setup](../../docs/HOSTED_INFERENCE.md) explains the separate critic endpoint, efficient pinned model and explicit paid opt-in. Keys stay outside the UI and repository; configuring a key alone does not enable paid calls.
 
 ## Reproduce measurements
 
-The frozen suite has **64 evaluation cases**: 48 SQuAD-derived reading questions and 16 synthetic extraction cases. A separate 18-case development split is kept for debugging. Public data may have appeared in model training; this is not an official SQuAD leaderboard submission. Details and licenses are in the [dataset card](examples/answer-suite-v1/README.md).
+The frozen suite has **64 evaluation cases**: 48 SQuAD-derived reading questions and 16 synthetic extraction cases. A separate 18-case development split is kept for debugging. Public data may have appeared in model training; this is not an official SQuAD leaderboard submission. Details and licenses are in the [dataset card](../../examples/answer-suite-v1/README.md).
 
 ```sh
 .venv/bin/python scripts/answer_benchmark.py run \
@@ -112,4 +114,4 @@ npm --prefix web test
 npm --prefix web run build
 ```
 
-The earlier refund/tool-action experiments, reports and release tags are preserved. They test a different problem and are not pooled into answer-quality metrics. See the [v0.4 project overview](README.v0.4.md) for those results.
+The earlier refund/tool-action experiments, reports and release tags are preserved. They test a different problem and are not pooled into answer-quality metrics. See the [v0.4 project overview](v0.4-tool-actions.md) for those results.
